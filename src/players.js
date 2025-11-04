@@ -7,9 +7,9 @@ import image4 from "./assets/Salah.jpeg";
 const players = [
   {
     name: "Kylian Mbappé",
-    team: "Paris Saint-Germain",
+    team: "Real Madrid",
     nationality: "French",
-    jerseyNumber: 7,
+    jerseyNumber: 10,
     age: 25,
     imageUrl: image1,
   },
